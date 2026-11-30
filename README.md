@@ -9,7 +9,7 @@ I'm currently building my knowledge in network security, cloud security and cybe
 ---
 
 ### 🎓 Education
-- M.Tech in Cybersecurity — REVA University (Pursuing)
+- M.Tech in Cybersecurity — RACE, REVA University (Pursuing)
 - B.E. in Computer Science and Engineering — Nagarjuna College of Engineering and Technology (2025)
 
 ### 🔐 Areas of Interest
